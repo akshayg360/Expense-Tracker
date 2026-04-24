@@ -137,6 +137,11 @@ celerybeat.pid
 # Environments
 .env
 .envrc
+
+# Local data
+*.db
+*.sqlite
+*.sqlite3
 .venv
 env/
 venv/
